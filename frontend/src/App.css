@@ -1,0 +1,159 @@
+.portal {
+  width: min(100%, 54rem);
+  min-height: 34rem;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  overflow: hidden;
+  border: 1px solid #d4e0d9;
+  border-radius: 1.5rem;
+  background: #fff;
+  box-shadow: 0 20px 60px rgb(22 49 42 / 12%);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  background: linear-gradient(145deg, #102e29, #1d5847);
+  color: #f2fbf5;
+}
+
+.wordmark {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.brand p {
+  margin: 0;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -0.055em;
+}
+
+.panel {
+  align-self: center;
+  min-width: 0;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+h1 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  letter-spacing: -0.04em;
+}
+
+.intro {
+  margin: 0.5rem 0 1.5rem;
+  color: #49615a;
+}
+
+form,
+.field {
+  display: grid;
+}
+
+form {
+  gap: 1rem;
+}
+
+.field {
+  gap: 0.4rem;
+}
+
+label {
+  font-weight: 650;
+}
+
+input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #b6c9bf;
+  border-radius: 0.6rem;
+  background: #fbfdfb;
+  color: inherit;
+}
+
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 4.75rem;
+}
+
+.password-field button {
+  position: absolute;
+  right: 0.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.primary {
+  width: 100%;
+  min-height: 3rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: #185545;
+  color: #fff;
+  font-weight: 700;
+}
+
+.primary:hover {
+  background: #103f33;
+}
+
+.text-button {
+  padding: 0.45rem 0.6rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: #145746;
+  font-weight: 700;
+}
+
+.text-button:hover {
+  background: #e9f4ee;
+}
+
+.notice,
+.error,
+.switch-form {
+  font-size: 0.9rem;
+}
+
+.notice {
+  color: #49615a;
+}
+
+.error {
+  margin: 0;
+  color: #a22128;
+}
+
+.switch-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-top: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #dce7e1;
+}
+
+@media (max-width: 640px) {
+  .portal {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .brand p {
+    display: none;
+  }
+}
